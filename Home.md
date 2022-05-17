@@ -1,4 +1,6 @@
 Welcome to the AnthonyGithub wiki!
+### ### HISTORY OF CABATUAN
+
 Cabatuan, officially the Municipality of Cabatuan (Hiligaynon: Banwa sang Cabatuan, Tagalog: Bayan ng Cabatuan), is a 2nd class municipality in the province of Iloilo, Philippines. According to the 2020 census, it has a population of 61,110 people. 
 
 It is mainly agricultural with 8,251.18 hectares (20,389.1 acres) of agricultural land. Certain crops are abundantly produced including rice, corn, sweet potato, taro, and cassava. Sugar cane, coffee, tropical fruits and vegetables, and coconut are also produced in certain areas. Cabatuananons also earn from livestock and poultry. Moreover, the land is also an excellent source of gravel and sand for the production of concrete[5]
