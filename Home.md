@@ -1,4 +1,4 @@
-HISTORY OF CABATUAN 
+**HISTORY OF CABATUAN** 
 
 ![Cabatuan Paklang](https://cabatuan.gov.ph/wp-content/uploads/2020/06/Logo-NEW-26June2020.jpg)
 
@@ -8,4 +8,4 @@ It is mainly agricultural with 8,251.18 hectares (20,389.1 acres) of agricultura
 
 The new Iloilo International Airport is located in Cabatuan; specifically in Barangay Tabucan, Barangay Tiring, Barangay Duyan-Duyan and Barangay Manguna, all in Cabatuan. The airport can be reached either from the Cabatuan access roads (Barangay Tabucan and Barangay Tiring, Cabatuan) or from the Pavia-Santa Barbara-Cabatuan (Barangay Duyan-Duyan, Cabatuan) access road.
 
-MABUHAY CABATUAN!!!
+**MABUHAY CABATUAN!!!**
