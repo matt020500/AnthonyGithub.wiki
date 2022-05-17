@@ -1,6 +1,6 @@
 HISTORY OF CABATUAN 
 
-https://cabatuan.gov.ph/wp-content/uploads/2020/06/Logo-NEW-26June2020.jpg
+
 
 Cabatuan, officially the Municipality of Cabatuan (Hiligaynon: Banwa sang Cabatuan, Tagalog: Bayan ng Cabatuan), is a 2nd class municipality in the province of Iloilo, Philippines. According to the 2020 census, it has a population of 61,110 people. 
 
