@@ -6,3 +6,4 @@ It is mainly agricultural with 8,251.18 hectares (20,389.1 acres) of agricultura
 
 The new Iloilo International Airport is located in Cabatuan;[6] specifically in Barangay Tabucan, Barangay Tiring, Barangay Duyan-Duyan and Barangay Manguna, all in Cabatuan. The airport can be reached either from the Cabatuan access roads (Barangay Tabucan and Barangay Tiring, Cabatuan) or from the Pavia-Santa Barbara-Cabatuan (Barangay Duyan-Duyan, Cabatuan) access road.[6]
 
+MABUHAY CABATUAN!!!
